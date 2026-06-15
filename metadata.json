@@ -1,0 +1,6 @@
+{
+  "name": "FaesaBack",
+  "description": "Uma rede de feedback identificada para estudantes universitários compartilharem críticas construtivas e sugerirem soluções concretas para os espaços do campus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
